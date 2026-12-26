@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2017",
+    "title": "Dhammapada",
+    "author": "F. Max Müller, translator",
+    "edition": "Historical English translation",
+    "category": "Pali canon",
+    "note": "A classic collection of verses on conduct, attention and liberation."
+  },
+  {
+    "id": "35185",
+    "title": "The Buddha's Path of Virtue",
+    "author": "F. L. Woodward, translator",
+    "edition": "1921",
+    "category": "Pali canon",
+    "note": "A second translation of the Dhammapada for comparison."
+  },
+  {
+    "id": "64623",
+    "title": "The Diamond Sutra",
+    "author": "William Gemmell, translator",
+    "edition": "1912",
+    "category": "Mahayana scripture",
+    "note": "Wisdom and non-clinging, translated from the Chinese."
+  },
+  {
+    "id": "51880",
+    "title": "Buddhist Birth Stories (Jātaka Tales), Vol. 1",
+    "author": "T. W. Rhys Davids, translator",
+    "edition": "1880",
+    "category": "Buddhist narratives",
+    "note": "Stories of previous lives of the Buddha, with scholarly introduction."
+  },
+  {
+    "id": "66870",
+    "title": "Tibetan Tales, Derived from Indian Sources",
+    "author": "Anton Schiefner and W. R. S. Ralston, translators",
+    "edition": "1906",
+    "category": "Tibetan literature",
+    "note": "Tales from Tibetan sources, including the Kangyur. An historical translation."
+  },
+  {
+    "id": "35895",
+    "title": "The Gospel of Buddha",
+    "author": "Paul Carus, compiler",
+    "edition": "1915 illustrated edition (text only)",
+    "category": "Historical anthology",
+    "note": "A compilation and interpretation, not a canonical sutra."
+  },
+  {
+    "id": "16847",
+    "title": "Hinduism and Buddhism: An Historical Sketch, Vol. 3",
+    "author": "Charles Eliot",
+    "edition": "1921",
+    "category": "Historical scholarship",
+    "note": "Includes Tibet and Kagyu history. Read as dated historical scholarship, not modern lineage authority."
+  }
+]

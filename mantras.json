@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Green Tara",
+    "text": "OM TARE TUTTARE TURE SVAHA",
+    "theme": "Compassion and swift liberating activity",
+    "source": "Traditional recitation; public practice guide"
+  },
+  {
+    "name": "Medicine Buddha",
+    "text": "Teyata Om Bekandze Bekandze Maha Bekandze Radza Samudgate Soha",
+    "theme": "Compassion toward illness and suffering",
+    "source": "Traditional recitation; public practice guide"
+  },
+  {
+    "name": "Avalokiteshvara (Chenrezig)",
+    "key": "Avalokiteshvara",
+    "text": "Om Mani Peme Hung",
+    "sanskrit": "Oṃ maṇi padme hūṃ",
+    "theme": "Great compassion",
+    "url": "https://kagyuoffice.org/the-karmapa-teaches-the-practice-of-chenrezik/"
+  },
+  {
+    "name": "Karmapa Khyenno",
+    "text": "Karmapa Khyenno",
+    "theme": "Karma Kagyu supplication — Karmapa, know me",
+    "url": "https://kagyuoffice.org/lamp-for-the-path-to-enlightenment-teachings-by-the-gyalwang-karmapa-day-one/"
+  },
+  {
+    "name": "Shakyamuni Buddha",
+    "text": "Teyata Om Mune Mune Maha Munaye Soha",
+    "sanskrit": "Tadyathā oṃ mune mune mahāmunaye svāhā",
+    "theme": "Recollection of the Buddha",
+    "url": "https://www.lotsawahouse.org/tibetan-masters/trulshik-rinpoche/homage-buddhas-and-bodhisattvas"
+  },
+  {
+    "name": "White Tara",
+    "text": "Om Tare Tuttare Ture Mama Ayur Punye Jnana Pushting Kuru Soha",
+    "sanskrit": "Oṃ tāre tuttāre ture mama āyur puṇya jñāna puṣṭiṃ kuru svāhā",
+    "theme": "Long life, wisdom and compassionate activity",
+    "url": "https://www.lotsawahouse.org/tibetan-masters/jamyang-khyentse-chokyi-lodro/concise-white-tara-sadhana"
+  },
+  {
+    "name": "Manjushri",
+    "text": "Om A Ra Pa Tsa Na Dhi",
+    "sanskrit": "Oṃ arapacana dhīḥ",
+    "theme": "Wisdom and clarity",
+    "url": "https://www.lotsawahouse.org/tibetan-masters/trulshik-rinpoche/homage-buddhas-and-bodhisattvas"
+  },
+  {
+    "name": "Amitabha",
+    "text": "Om Ami Dewa Hrih",
+    "theme": "Boundless light and aspirations toward Dewachen",
+    "url": "https://www.lotsawahouse.org/tibetan-masters/trulshik-rinpoche/homage-buddhas-and-bodhisattvas"
+  },
+  {
+    "name": "Amitayus",
+    "text": "Om Amarani Jiwanti Ye Soha",
+    "sanskrit": "Oṃ amaraṇi jīvantaye svāhā",
+    "theme": "Long life and merit",
+    "url": "https://www.lotsawahouse.org/tibetan-masters/trulshik-rinpoche/homage-buddhas-and-bodhisattvas"
+  },
+  {
+    "name": "Vajrasattva (short)",
+    "text": "Om Benza Sato Hung",
+    "sanskrit": "Oṃ vajrasattva hūṃ",
+    "theme": "Purification and renewal",
+    "url": "https://www.lotsawahouse.org/tibetan-masters/khenpo-jigme-phuntsok/cintamani-vajrasattva-sadhana"
+  },
+  {
+    "name": "Guru Rinpoche",
+    "text": "Om Ah Hung Benza Guru Pema Siddhi Hung",
+    "sanskrit": "Oṃ āḥ hūṃ vajra guru padma siddhi hūṃ",
+    "theme": "Devotion to Padmasambhava",
+    "url": "https://www.lotsawahouse.org/tibetan-masters/trulshik-rinpoche/homage-buddhas-and-bodhisattvas"
+  },
+  {
+    "name": "Heart Sutra",
+    "text": "Tadyatha Om Gate Gate Paragate Parasamgate Bodhi Svaha",
+    "theme": "Perfection of wisdom",
+    "url": "https://fpmt.org/wp-content/uploads/education/pdfs/Heart_Sutra_Mantra.pdf"
+  },
+  {
+    "name": "Three sacred syllables",
+    "text": "Om Ah Hum",
+    "theme": "Body, speech and mind; offering",
+    "source": "Traditional recitation; public practice guide"
+  }
+]
